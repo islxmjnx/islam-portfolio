@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-size: cover;
+  height: 100vh;
+
+  background-image: linear-gradient(
+      to right,
+      rgba(11, 11, 73, 0.685) 30%,
+      rgba(70, 70, 71, 0.685)
+    ),
+    url(avatar-neytiri-avatar-wallpaper-preview.jpg);
+}
+body:hover {
+  background-image: linear-gradient(
+      to right,
+      rgba(11, 11, 73, 0.685) 30%,
+      transparent
+    ),
+    url(avatar-neytiri-avatar-wallpaper-preview.jpg);
+}
+
+section {
+  padding: 50px;
+  font-style: italic; /* مائل */
+  font-family: Arial, Helvetica, sans-serif; /* خط بدون serif */
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+header .logo a {
+  display: inline-block; /* مهم عشان scale يشتغل صح */
+  padding: 5px 10px;
+  text-decoration: none;
+  font-size: 2rem;
+  font-weight: bold;
+  font-family: "Arial Black", sans-serif;
+  background: linear-gradient(to right, #00d4ff, #0077ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transform-origin: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, text-shadow 0.3s ease;
+}
+
+header .logo a:hover {
+  transform: scale(1.1);
+  text-shadow: 4px 4px 6px rgba(0, 0, 0, 0.35);
+}
+
+header nav a {
+  margin-left: 20px;
+  font-size: 25px;
+  color: white;
+  text-decoration: none;
+  transition: all 0.5s;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+  font-size: 30px;
+}
+
+.content {
+  color: white;
+
+  width: 300px;
+  display: flex;
+  height: 100vh;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  translate: 0px -50px;
+}
+.content h1 {
+  font-size: 60px;
+}
+.content button {
+  font-size: 15px;
+  width: 130px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  background-color: white;
+  transition: 0.5s;
+}
+
+.content button:hover {
+  scale: 1.1;
+  cursor: pointer;
+  color: white;
+  background-color: black;
+}
